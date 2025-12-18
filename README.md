@@ -1,16 +1,38 @@
-## Hi there 👋
+# 👋 Hi, I’m Hareesh M
 
-<!--
-**hareeshmaiseo/hareeshmaiseo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI SEO | GEO | AEO | SXO**
 
-Here are some ideas to get you started:
+I help brands win visibility in the age of **AI-driven search & answer engines**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 What I Work On
+- Generative Search Optimization (GEO)
+- Answer Engine Optimization (AEO)
+- AI-first SEO frameworks
+- SXO (Search Experience Optimization)
+- Content systems for Google SGE, ChatGPT & Perplexity
+
+> SEO is no longer about ranking pages.  
+> It’s about becoming the answer.
+
+---
+
+## 📊 GitHub Stats
+![Hareesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=hareeshmaiseo&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hareeshmaiseo&layout=compact&theme=tokyonight)
+
+---
+
+## 🧠 Featured Projects
+➡️ Check pinned repositories below for:
+- GEO & AEO frameworks  
+- AI SEO experiments  
+- SEO automation ideas  
+
+---
+
+## 🤝 Let’s Connect
+- Building in public
+- Open to consulting & collaborations
