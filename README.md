@@ -1,4 +1,4 @@
-# 👋 Hi, I’m Hareesh M
+# 👋 Hi, I’m Hareesh Mahadevan
 
 **AI SEO | GEO | AEO | SXO**
 
